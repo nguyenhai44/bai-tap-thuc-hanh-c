@@ -13,7 +13,7 @@ int main(){
 		   printf("%d\t",i);
 	    }
     }
-    printf("\nso le:\t");
+    printf("\so le:\t");
 	for( int j=1;j<=n;j++){
 		
 		if(j%2!=0){
